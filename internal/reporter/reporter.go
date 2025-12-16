@@ -2,7 +2,7 @@ package reporter
 
 import (
 	"fmt"
-	"go-project-1/internal/analyzer" // or your module name
+	"go-project-1/internal/analyzer"
 )
 
 func PrintStats(s analyzer.Stats) {
